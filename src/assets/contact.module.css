@@ -1,0 +1,44 @@
+.div_main {
+  padding-top: 40px;
+  padding-bottom: 100px;
+  background-color: rgb(255, 255, 255);
+}
+.ss {
+  display: flex;
+  justify-content: center;
+  background-color: rgb(255, 255, 255);
+}
+.contact_container {
+  margin-top: 20px;
+  overflow: hidden;
+
+  padding: 10px 0;
+}
+.slide a img {
+  margin-left: 90px;
+  width: 200px;
+  user-select: none;
+}
+.slide {
+  display: flex;
+  justify-content: space-between;
+  width: max-content;
+
+  animation: scroll-ltr-seamless 5s linear infinite;
+}
+.slide a {
+  margin-top: 60px;
+  padding: 0 20px;
+  white-space: nowrap;
+}
+@keyframes scroll-ltr-seamless {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.slide:hover {
+  animation-play-state: paused;
+}

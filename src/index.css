@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0; /* เอา background-color ออกจากตรงนี้ */
+}
+body {
+  /* ย้ายมาไว้ที่นี่แทน */
+  background-color: rgb(199, 229, 246);
+}
+.container_main {
+  display: flex;
+  justify-content: center;
+}
+.container_main2 {
+  background-color: rgb(255, 255, 255);
+  width: 1400px;
+  height: 100vh;
+}

@@ -1,0 +1,42 @@
+.home_container {
+  display: grid;
+  place-items: center;
+  margin-bottom: 80px;
+  background-color: rgb(255, 255, 255);
+}
+.img_profile {
+  margin-top: 30px;
+  user-select: none;
+  cursor: default;
+
+  transition: transform 0.5s;
+}
+.img_profile img {
+  border-radius: 50%;
+  width: 500px;
+}
+
+.img_profile:hover {
+  transform: translate(-10px, -20px);
+}
+.nickname_text p {
+  font-size: 40px;
+  user-select: none;
+  cursor: default;
+  margin-bottom: 20px;
+}
+.text {
+  width: 500px;
+}
+.text p {
+  text-align: center;
+  white-space: pre-line;
+  padding: 20px;
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #444;
+  line-height: 1.6;
+  font-size: 25px;
+  user-select: none;
+  cursor: default;
+}

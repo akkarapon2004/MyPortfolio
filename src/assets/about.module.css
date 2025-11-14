@@ -1,0 +1,196 @@
+.big_container {
+  width: 100%;
+  background-color: rgb(255, 255, 255);
+  padding-bottom: 40px;
+}
+.title {
+  display: flex;
+  justify-content: center;
+}
+.container {
+  position: relative;
+}
+.mix_content {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  padding-top: 30px;
+}
+.content_left {
+  width: 30%;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+.content_right {
+  flex: 1;
+  border-radius: 10px;
+  padding: 0px;
+  margin: 40px;
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  transition: transform 0.5s ease;
+}
+.content_left_in {
+  border-radius: 15px;
+  padding: 10px;
+
+  margin-top: 20px;
+  width: 90%;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 0px 10px 10px rgba(0, 85, 255, 0.3);
+
+  transition: transform 0.5s;
+}
+.content_left_in div {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.content_left_in h1 {
+  user-select: none;
+  cursor: default;
+}
+.left_in_left {
+  font-size: 24px;
+  user-select: none;
+  cursor: default;
+}
+.left_in_right {
+  font-size: 20px;
+  color: rgb(163, 163, 163);
+  padding-top: 5px;
+  user-select: none;
+  cursor: default;
+}
+.content_right_top,
+.content_right_bottom {
+  border-radius: 20px;
+  padding: 80px;
+  box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+.h_title1 {
+  position: absolute;
+  top: 100px;
+  background-color: white;
+  left: 210px;
+  padding: 10px;
+  user-select: none;
+  cursor: default;
+}
+.h_title2 {
+  position: absolute;
+  background-color: white;
+  right: 650px;
+  top: 100px;
+  padding: 10px;
+  user-select: none;
+  cursor: default;
+}
+.h_title3 {
+  position: absolute;
+  background-color: white;
+  padding: 10px;
+  right: 650px;
+  top: 453px;
+  user-select: none;
+  cursor: default;
+}
+.h_title4 {
+  position: absolute;
+  background-color: white;
+  padding: 10px;
+  right: 600px;
+  top: 780px;
+  user-select: none;
+  cursor: default;
+}
+.content_right_bottom p,
+.content_right_top p {
+  transition: transform 0.5s ease;
+  text-indent: 40px;
+  font-size: 24px;
+  font-weight: 700;
+  user-select: none;
+  cursor: default;
+}
+.p1 {
+  transition: transform 0.5s ease;
+}
+.skill_container {
+  display: flex;
+  margin-left: 20px;
+  margin-right: 20px;
+  border-radius: 20px;
+  padding: 40px 30px 30px 30px;
+  box-shadow: inset 5px 5px 10px rgba(0, 0, 0, 0.2);
+}
+.skill_detail {
+  border: 1px solid rgb(184, 184, 184);
+  border-radius: 20px;
+  display: flex;
+  padding: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-bottom: 20px;
+}
+
+/* ต้องเขียนแยกออกมาแบบนี้ */
+.skill_detail .skill_content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 70px;
+  width: 160px;
+}
+.skill_detail .skill_content h1 {
+  font-weight: 900;
+  user-select: none;
+  cursor: default;
+}
+.skill_detail .skill_content_star {
+  display: flex;
+  justify-content: space-around;
+}
+.skill_detail .skill_content_star p {
+  font-size: 24px;
+  user-select: none;
+  cursor: default;
+}
+.skill_detail img {
+  width: 70px;
+  user-select: none;
+  cursor: default;
+}
+.skill_con_left,
+.skill_con_center,
+.skill_con_right {
+  border-radius: 20px;
+  flex: 1;
+  box-shadow: 0px 10px 10px rgba(0, 85, 255, 0.3);
+  margin: 20px;
+  padding: 20px;
+
+  transition: transform 0.5s ease;
+}
+
+.content_left_in:hover,
+.content_right_bottom p:hover,
+.p1:hover,
+.skill_con_left:hover,
+.skill_con_center:hover,
+.skill_con_right:hover {
+  transform: translate(-10px, -15px);
+}
